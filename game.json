@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "title": "Ski Slalom",
+  "description": "Carve through slalom gates on fresh snow, dodge pine trees and race the clock, or ride an endless slope with jumps. Free skiing in your browser.",
+  "about": "Ski Slalom sends you down a snowy mountain seen from above, leaving two neat ski tracks in the fresh powder behind you. Slalom gates of red and blue flags mark the course, and snow-covered pines and rocks line the slope.\n\nSteering is all about the angle of your skis. Point straight down the hill and you pick up speed quickly; turn across the slope and you slow down, and turning almost sideways brings you to a stop. Drag left or right to carve, and plan each turn early so you pass between the two flags of every gate. Miss one and three seconds are added to your time, and hitting a tree or a rock stops you completely.\n\nChoose a gentle blue run, the classic red run or a black run with narrow gates and tight turns, and chase your best time on each. Or try Free ride: an endless descent with jumps and bonus flags that gets denser the further you go, until your third fall.",
+  "howToPlay": "Drag or hold left or right to turn your skis. Pointing downhill makes you faster, turning across the slope slows you down. In Slalom pass between the two flags of every gate; missed gates add three seconds. Avoid trees and rocks.",
+  "controls": [
+    {
+      "input": "Drag / hold left or right",
+      "action": "Carve in that direction"
+    },
+    {
+      "input": "← / →",
+      "action": "Turn with the keyboard"
+    },
+    {
+      "input": "↓",
+      "action": "Point straight downhill"
+    },
+    {
+      "input": "Esc / P",
+      "action": "Pause"
+    }
+  ],
+  "tips": [
+    "Start each turn before you reach the gate, not at it.",
+    "A smooth line is faster than sharp zigzags.",
+    "If you are going too fast, turn across the slope to scrub speed.",
+    "In Free ride, jumps give bonus points and carry you over obstacles."
+  ],
+  "faq": [
+    {
+      "question": "Is Ski Slalom free to play?",
+      "answer": "Yes. Ski Slalom is free and runs in your browser, with no download or account."
+    },
+    {
+      "question": "What happens if I miss a gate?",
+      "answer": "Three seconds are added to your final time, so it is usually worth slowing down to make every gate."
+    },
+    {
+      "question": "Is every course the same?",
+      "answer": "No. Each run lays out the gates and trees freshly, so you learn to read the slope rather than memorise it."
+    }
+  ],
+  "category": "Sports",
+  "tags": [
+    "skiing",
+    "slalom",
+    "winter sports",
+    "snow",
+    "racing"
+  ],
+  "author": "PewPlay",
+  "playMode": "SinglePlayer",
+  "orientation": "any",
+  "cover": "cover.jpg",
+  "screenshots": [
+    "screenshots/1.jpg",
+    "screenshots/2.jpg",
+    "screenshots/3.jpg"
+  ],
+  "added": "2026-12-01",
+  "draft": false
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ski Slalom</title>
+  <link rel="stylesheet" href="style.css">
+  <style>:root { --bg: #dfeaf4; --accent: #e0383a; }</style>
+</head>
+<body>
+  <main id="game-container">
+    <canvas id="game" aria-label="Ski Slalom game area"></canvas>
+
+    <div class="topbar">
+      <button id="pause-btn" class="icon-btn" type="button" aria-label="Pause"></button>
+      <button id="mute-btn" class="icon-btn" type="button" aria-label="Mute"></button>
+    </div>
+
+    <!-- Menu / pausa / fine partita -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-content">
+        <h1 id="overlay-title"></h1>
+        <p id="overlay-text"></p>
+        <div id="overlay-choices"></div>
+        <div id="overlay-buttons"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Percorsi SEMPRE relativi: il gioco viene pubblicato in /<nome-repo>/play/ -->
+  <script>window.PP_INFO = {"howToPlay": "Drag or hold left or right to turn your skis. Pointing downhill makes you faster, turning across the slope slows you down. In Slalom pass between the two flags of every gate; missed gates add three seconds. Avoid trees and rocks.", "controls": [{"input": "Drag / hold left or right", "action": "Carve in that direction"}, {"input": "← / →", "action": "Turn with the keyboard"}, {"input": "↓", "action": "Point straight downhill"}, {"input": "Esc / P", "action": "Pause"}], "tips": ["Start each turn before you reach the gate, not at it.", "A smooth line is faster than sharp zigzags.", "If you are going too fast, turn across the slope to scrub speed.", "In Free ride, jumps give bonus points and carry you over obstacles."]};</script>
+  <script src="kit.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
